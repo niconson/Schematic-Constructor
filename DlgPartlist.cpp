@@ -804,8 +804,40 @@ void CDlgPartlist::OnBnClickedSall()
 
 void CDlgPartlist::OnBnClickedHpcb()
 {
+	m_view->OnGroupCancelSel();
 	OnHighlight();
-	m_view->m_Doc->SwitchToPCB();
+	int sv_pg = m_view->m_Doc->Pages.GetActiveNumber();
+	int pcbi = m_view->m_Doc->Pages.GetPcbIndex(sv_pg);
+	int max_i = -1;
+	for (int pg = 0; pg < MAX_PAGES; pg++)
+	{
+		BOOL indx = m_view->m_Doc->Pages.GetPcbIndex(pg);
+		if (indx == pcbi)
+			max_i = pg;
+	}
+	BOOL bF = TRUE;
+	for (int pg = 0; pg < MAX_PAGES; pg++)
+	{
+		BOOL indx = m_view->m_Doc->Pages.GetPcbIndex(pg);
+		if (indx == pcbi)
+		{
+			m_view->m_Doc->SwitchToPage(pg, TRUE, FALSE);
+			if (pg == max_i)
+			{
+				if (bF)
+					m_view->m_Doc->SwitchToPCB(0, 0, 1, 1);
+				m_view->m_Doc->SwitchToPCB(0, 0, 0, 0);
+			}
+			else if (bF)
+			{
+				bF = FALSE;
+				m_view->m_Doc->SwitchToPCB(0, 0, 1, 1);
+			}
+			else
+				m_view->m_Doc->SwitchToPCB(0, 0, 1, 0);
+		}
+	}
+	m_view->m_Doc->SwitchToPage(sv_pg, TRUE, FALSE);
 }
 
 

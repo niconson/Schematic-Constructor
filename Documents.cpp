@@ -12474,7 +12474,7 @@ void CFreePcbDoc::PlayRefList( int i )
 			m_view->m_dlg_partlist->ImportPartlist(TRUE);
 }
 
-void CFreePcbDoc::EnsureNotMinimized( HWND hWnd, BOOL bGRAB, BOOL bIronScale )
+void CFreePcbDoc::EnsureNotMinimized( HWND hWnd, BOOL bGRAB, BOOL bIronScale, CString Reset)
 {
 	CMainFrame * frm = (CMainFrame*)AfxGetMainWnd();
 	frm->SetTimer( TMR_SW_PCB, INT_MAX, 0 );
@@ -12600,12 +12600,13 @@ void CFreePcbDoc::EnsureNotMinimized( HWND hWnd, BOOL bGRAB, BOOL bIronScale )
 			BLK_SELECTED = 1;
 		}
 	}
+	CString mess = Reset;
+	if (bIronScale)
+		mess = "*" + Reset;
+	OnSendMess(hWnd, &mess);
+
 	if( count )
 	{
-		CString mess="cancel_sel";
-		if( bIronScale )
-			mess="*cancel_sel";
-		OnSendMess( hWnd, &mess );
 		if( bGRAB )
 			mess = "move:" + P;
 		else if( BLK_SELECTED )
@@ -12619,21 +12620,22 @@ void CFreePcbDoc::EnsureNotMinimized( HWND hWnd, BOOL bGRAB, BOOL bIronScale )
 		if( bIronScale )
 			mess = "*" + mess;
 		OnSendMess( hWnd, &mess );
-		if( bGRAB == 0 )
-		{
-			if( bIronScale )
-				mess = "*show_sel";
-			else
-				mess = "show_sel";
-			Sleep(100);// for redrawing freepcb window
-			OnSendMess( hWnd, &mess );
-		}
 	}
 	else
 	{
 		CString mess = "check_netlist";
 		SetForegroundWindow(hWnd);
 		OnSendMess( hWnd, &mess );
+	}
+
+	if (bGRAB == 0)
+	{
+		if (bIronScale)
+			mess = "*show_sel";
+		else
+			mess = "show_sel";
+		Sleep(100);// for redrawing freepcb window
+		OnSendMess(hWnd, &mess);
 	}
 }
 
@@ -12677,7 +12679,7 @@ void CFreePcbDoc::SwitchToPcbOnButton()
 	else
 		SwitchToPCB();
 }
-void CFreePcbDoc::SwitchToPCB( BOOL duty, BOOL bGRAB, BOOL bIronScale )
+void CFreePcbDoc::SwitchToPCB( BOOL duty, BOOL bGRAB, BOOL bIronScale, BOOL bCANCELSEL)
 {
 	CString PcbName = "";
 	BOOL noPcbFile = 0;
@@ -12738,7 +12740,10 @@ void CFreePcbDoc::SwitchToPCB( BOOL duty, BOOL bGRAB, BOOL bIronScale )
 	HWND wnd = FindWindow(NULL,name);
 	if( wnd )
 	{
-		EnsureNotMinimized(wnd,bGRAB,bIronScale);
+		if(bCANCELSEL)
+			EnsureNotMinimized(wnd,bGRAB,bIronScale);
+		else
+			EnsureNotMinimized(wnd, bGRAB, bIronScale, "save_selection");
 	}
 	else
 	{
@@ -12746,7 +12751,10 @@ void CFreePcbDoc::SwitchToPCB( BOOL duty, BOOL bGRAB, BOOL bIronScale )
 		wnd = FindWindow(NULL,name);
 		if( wnd )
 		{
-			EnsureNotMinimized(wnd,bGRAB,bIronScale);
+			if (bCANCELSEL)
+				EnsureNotMinimized(wnd, bGRAB, bIronScale);
+			else
+				EnsureNotMinimized(wnd, bGRAB, bIronScale, "save_selection");
 		}
 		else
 		{

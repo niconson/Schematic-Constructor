@@ -512,9 +512,9 @@ public:
 	//
 	afx_msg void SwitchToPCB();
 	void SwitchToPcbOnButton();
-	void SwitchToPCB( BOOL duty, BOOL bGRAB, BOOL bIronScale = 0 );
+	void SwitchToPCB( BOOL duty, BOOL bGRAB, BOOL bIronScale = 0, BOOL bCANCELSEL=TRUE);
 	void SwitchToCDS( CString * CdsFile=NULL, CString * PartRef=NULL, BOOL bMERGE=FALSE );
-	void EnsureNotMinimized( HWND hWnd, BOOL bGRAB, BOOL bIronScale );
+	void EnsureNotMinimized( HWND hWnd, BOOL bGRAB, BOOL bIronScale, CString Reset="cancel_sel");
 	void PlayRefList( int i );
 	HWND OnSendMess( HWND hWnd, CString * mess );
 };

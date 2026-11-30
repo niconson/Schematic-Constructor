@@ -60,6 +60,10 @@ d:\freepcbdev\schematic constructor\debug\cpdftime.obj
 d:\freepcbdev\schematic constructor\debug\cpdfticint.obj
 d:\freepcbdev\schematic constructor\debug\cpdftextbox.obj
 d:\freepcbdev\schematic constructor\debug\cpdftext.obj
+d:\freepcbdev\schematic constructor\debug\dlgpartlist.sbr
+d:\freepcbdev\schematic constructor\debug\documents.sbr
+d:\freepcbdev\schematic constructor\debug\documents.obj
+d:\freepcbdev\schematic constructor\debug\dlgpartlist.obj
 d:\freepcbdev\schematic constructor\debug\freecds.pch
 d:\freepcbdev\schematic constructor\debug\stdafx.sbr
 d:\freepcbdev\schematic constructor\debug\stdafx.obj
@@ -112,7 +116,6 @@ d:\freepcbdev\schematic constructor\debug\dlgmoveorigin.sbr
 d:\freepcbdev\schematic constructor\debug\dlgmymessagebox.sbr
 d:\freepcbdev\schematic constructor\debug\dlgmymessagebox2.sbr
 d:\freepcbdev\schematic constructor\debug\dlgpdflayers.sbr
-d:\freepcbdev\schematic constructor\debug\dlgpartlist.sbr
 d:\freepcbdev\schematic constructor\debug\dlgpinmap.sbr
 d:\freepcbdev\schematic constructor\debug\dlgprojectoptions.sbr
 d:\freepcbdev\schematic constructor\debug\dlgprotection.sbr
@@ -133,7 +136,6 @@ d:\freepcbdev\schematic constructor\debug\dlgreassignlayers.obj
 d:\freepcbdev\schematic constructor\debug\dlgprotection.obj
 d:\freepcbdev\schematic constructor\debug\dlgprojectoptions.obj
 d:\freepcbdev\schematic constructor\debug\dlgpinmap.obj
-d:\freepcbdev\schematic constructor\debug\dlgpartlist.obj
 d:\freepcbdev\schematic constructor\debug\dlgpdflayers.obj
 d:\freepcbdev\schematic constructor\debug\dlgmymessagebox2.obj
 d:\freepcbdev\schematic constructor\debug\dlgmymessagebox.obj
@@ -143,7 +145,6 @@ d:\freepcbdev\schematic constructor\debug\dlglayers.obj
 d:\freepcbdev\schematic constructor\debug\dlgindexing.obj
 d:\freepcbdev\schematic constructor\debug\dlgimportpart.obj
 d:\freepcbdev\schematic constructor\debug\dlgimportoptions.obj
-d:\freepcbdev\schematic constructor\debug\documents.sbr
 d:\freepcbdev\schematic constructor\debug\freepcbview.sbr
 d:\freepcbdev\schematic constructor\debug\freesch.sbr
 d:\freepcbdev\schematic constructor\debug\gerber.sbr
@@ -182,7 +183,6 @@ d:\freepcbdev\schematic constructor\debug\importnetlist.obj
 d:\freepcbdev\schematic constructor\debug\gerber.obj
 d:\freepcbdev\schematic constructor\debug\freesch.obj
 d:\freepcbdev\schematic constructor\debug\freepcbview.obj
-d:\freepcbdev\schematic constructor\debug\documents.obj
 d:\freepcbdev\schematic constructor\debug\undolist.sbr
 d:\freepcbdev\schematic constructor\debug\file_io.sbr
 d:\freepcbdev\schematic constructor\debug\gpc_232.sbr
@@ -203,6 +203,7 @@ d:\freepcbdev\schematic constructor\debug\freecds.exe
 d:\freepcbdev\schematic constructor\debug\freecds.map
 d:\freepcbdev\schematic constructor\debug\freecds.pdb
 d:\freepcbdev\schematic constructor\debug\freesch.res
+d:\freepcbdev\schematic constructor\debug\схематор.iobj
 d:\freepcbdev\schematic constructor\debug\freesch.tlog\bscmake.command.1.tlog
 d:\freepcbdev\schematic constructor\debug\freesch.tlog\bscmake.read.1.tlog
 d:\freepcbdev\schematic constructor\debug\freesch.tlog\bscmake.write.1.tlog
