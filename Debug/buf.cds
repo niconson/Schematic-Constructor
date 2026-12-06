@@ -7,39 +7,39 @@ library_folder: "d:\works\fp_lib"
 full_library_folder: "d:\works\fp_lib\my_lib"
 CAM_folder: ""
 netlist_completed: "0"
-bom_options: "83886241"
-page_number: "2"
+bom_options: "1074462880"
+page_number: "0"
 parent_index: "2"
 alignment: 0.70
-partlist_size_x: "534"
-partlist_size_y: "391"
-partlist_pos_x: "121"
-partlist_pos_y: "78"
+partlist_size_x: "636"
+partlist_size_y: "226"
+partlist_pos_x: "115"
+partlist_pos_y: "80"
 partlist_col_w: "960223292"
-netlist_file_path: "d:\works\projects\niconson electronics\Test\version-01\related_files\CDS_netlist\Test-01.fpc"
-pcb_name: "Test-01.fpc" 4
-pcb_name: "Test-02.fpc" 8
+netlist_file_path: "D:\works\projects\niconson electronics\Bermart-BT\version-03\related_files\CDS_netlist\Board.fpc"
+pcb_name: "ChildrenBoard.fpc" 0
+pcb_name: "Board.fpc" 1
 netlist_format: 0
 page_mirror_mask: 0
 default_font: 11
-default_node_width: -1100000
+default_node_width: -1000000
 autosave_interval: 60
 m_client_rect_left: 0
-m_client_rect_right: 1464
-m_client_rect_bottom: 704
+m_client_rect_right: 1520
+m_client_rect_bottom: 710
 m_client_rect_top: 0
-m_org_x: -101151
-m_org_y: -63386
-m_scale_factor: 169932
-m_attr_size: 1000000 110000 1000000 110000 1000000 110000 1000000 110000 1000000 110000 1000000 110000
+m_org_x: -14144
+m_org_y: 21201
+m_scale_factor: 38818
+m_attr_size: 1000000 100000 1000000 100000 1000000 100000 1000000 100000 1000000 100000 1000000 100000
 m_user_scale: 1.0000000000
 units: MM
 
-m_sel_mask: -33
-m_visible_layers: 1048575
-m_top_layer: 10
+m_sel_mask: -1
+m_visible_layers: 1048571
+m_top_layer: 6
 m_grid_style: 0
-visible_grid_spacing: 10000000.000000
+visible_grid_spacing: 2000000.000000
   visible_grid_item: 20mil
   visible_grid_item: 50mil
   visible_grid_item: 100mil
@@ -65,7 +65,7 @@ visible_grid_spacing: 10000000.000000
   visible_grid_item: 50mm
   visible_grid_item: 100mm
 
-polyline_grid_spacing: 1000000.000000
+polyline_grid_spacing: 400000.000000
   placement_grid_item: 5mil
   placement_grid_item: 10mil
   placement_grid_item: 20mil
@@ -95,7 +95,7 @@ polyline_grid_spacing: 1000000.000000
   placement_grid_item: 5mm
   placement_grid_item: 10mm
 
-text_grid_spacing: 250000.000000
+text_grid_spacing: 100000.000000
   text_grid_item: 0.1mil
   text_grid_item: 0.5mil
   text_grid_item: 1mil
@@ -143,14 +143,14 @@ drc_part_attr_to_poly: 100000
 drc_pin_attr_to_attr: 254000
 drc_pin_attr_to_poly: 254000
 
-default_polyline_width:0.2mm
-n_additional_layers: 5
+default_polyline_width:0.3mm
+n_additional_layers: 4
 m_pdf_font_i: 22
 m_pdf_margin: 0.01
 pdf_checking: 1026
   layer_info: "перемещение" 0 130 130 130 1
   layer_info: "фон доски" 1 178 178 178 1
-  layer_info: "видимая сетка" 2 22 22 22 1
+  layer_info: "видимая сетка" 2 22 22 22 0
   layer_info: "подсветка" 3 255 255 0 1
   layer_info: "метки (DRC)" 4 0 255 128 1
   layer_info: "безхозный" 5 255 0 0 1
@@ -167,7 +167,7 @@ pdf_checking: 1026
   layer_info: "поверхностный" 16 0 255 0 1
   layer_info: "невидимый" 17 0 0 0 1
   layer_info: "фоновый" 18 128 128 255 1
-  layer_info: "контурный" 19 0 115 60 1
+  layer_info: "контурный" 19 0 115 60 0
   layer_info: "медный" 20 40 165 90 0
   layer_info: "защитный" 21 196 196 196 0
   layer_info: "фрезерный" 22 237 205 178 0
@@ -215,31 +215,73 @@ pdf_checking: 1026
   pdf_layer_info: "undefined" 31 255 255 255 0
 
 m_bom_colors: 0 0 0 155 155 155 0 0 0 166 166 166 255 255 111 0 0 255 140 140 140
-  ref_list: "RefList-1"
+  merge: "Merge-1"
+  merge: "Merge-2"
+  merge: "Merge-3"
+  merge: "Merge-4"
+  merge: "Merge-5"
 
 [graphics]
 
-rename_page: "Page 1"
-bmp_src: "d:\works\projects\niconson electronics\Test\version-01\related_files\pictures\00001.PIC"
-outline: 4 0 15 200003 -1 -1 -1 0 0
-  corner: 1 -62000000 -49000000 0 0
-  corner: 2 -62000000 -2000000 0 0
-  corner: 3 -5000000 -2000000 0 0
-  corner: 4 -5000000 -49000000 0 0
-description: "Empty Ref List!'|start_number: 1'|end_number: 100'|sorting_column: 5'|detail_column_width: 10'|ignore_those_without_value: 1'|include_ref_list: not_used'|exclude_ref_list: not_used'|column_order: 12345'|pcb_name: Test-01.fpc'|command: BOM" -52560953 -10841269 14 0 4782224 110000 -1 -1 11 1
+rename_page: "Тестер схема"
+bmp_src: "D:\works\projects\niconson electronics\Bermart-BT\version-03\related_files\pictures\00001.PIC"
+bmp_src: "D:\works\projects\niconson electronics\Bermart-BT\version-03\related_files\pictures\00005.PIC"
+bmp_src: "D:\works\projects\niconson electronics\Bermart-BT\version-03\related_files\pictures\00002.PIC"
+polyline: 2 0 15 300007 -1 -1 -1 0 0
+  corner: 1 800000 42800000 0 0
+  corner: 2 2800000 42800000 0 0
+description: "2'|suffix: A'|LINK: CMR'|pin_name: 2'|page_number: 2'|command: BLK_PTR" 3600000 42300000 14 0 1000000 100000 -1 -1 11 1
 
-add_new_page: "Page 2"
-bmp_src: "d:\works\projects\niconson electronics\Test\version-01\related_files\pictures\00001.PIC"
-add_new_page: "Page 3"
-bmp_src: "d:\works\projects\niconson electronics\Test\version-01\related_files\pictures\00001.PIC"
-outline: 4 0 15 200003 -1 -1 -1 0 0
-  corner: 1 -57000000 -50000000 0 0
-  corner: 2 -57000000 -3000000 0 0
-  corner: 3 0 -3000000 0 0
-  corner: 4 0 -50000000 0 0
-description: "PCB:  Test-02.fpc'ITEM`VALUE``FOOTPRINT``CNT`DETAILS``'````````#'1`A3``PART``1`Frame1``'````````#'2`100k``0603``4`R1...R4``'|start_number: 1'|end_number: 100'|sorting_column: 5'|detail_column_width: 10'|ignore_those_without_value: 1'|include_ref_list: not_used'|exclude_ref_list: not_used'|column_order: 12345'|pcb_name: Test-02.fpc'|command: BOM" -47560953 -11841269 14 0 4782224 110000 -1 -1 11 1
+polyline: 2 0 15 300007 -1 -1 -1 0 0
+  corner: 1 800000 41200000 0 0
+  corner: 2 2800000 41200000 0 0
+description: "3'|suffix: A'|LINK: CMR'|pin_name: 3'|page_number: 2'|command: BLK_PTR" 3600000 40700000 14 0 1000000 100000 -1 -1 11 1
 
-add_new_page: "Page 4"
-bmp_src: "d:\works\projects\niconson electronics\Test\version-01\related_files\pictures\00001.PIC"
-add_new_page: "й323"
+polyline: 2 0 15 300007 -1 -1 -1 0 0
+  corner: 1 800000 39600000 0 0
+  corner: 2 2800000 39600000 0 0
+description: "4'|suffix: A'|LINK: CMR'|pin_name: 4'|page_number: 2'|command: BLK_PTR" 3600000 39100000 14 0 1000000 100000 -1 -1 11 1
+
+polyline: 2 0 15 300007 -1 -1 -1 0 0
+  corner: 1 800000 38000000 0 0
+  corner: 2 2800000 38000000 0 0
+description: "5'|suffix: A'|LINK: CMR'|pin_name: 5'|page_number: 2'|command: BLK_PTR" 3600000 37500000 14 0 1000000 100000 -1 -1 11 1
+
+polyline: 2 0 15 300007 -1 -1 -1 0 0
+  corner: 1 800000 33200000 0 0
+  corner: 2 2800000 33200000 0 0
+description: "8'|suffix: A'|LINK: CMR'|pin_name: 8'|page_number: 2'|command: BLK_PTR" 3600000 32700000 14 0 1000000 100000 -1 -1 11 1
+
+polyline: 2 0 15 300007 -1 -1 -1 0 0
+  corner: 1 800000 34800000 0 0
+  corner: 2 2800000 34800000 0 0
+description: "7'|suffix: A'|LINK: CMR'|pin_name: 7'|page_number: 2'|command: BLK_PTR" 3600000 34300000 14 0 1000000 100000 -1 -1 11 1
+
+polyline: 2 0 15 300007 -1 -1 -1 0 0
+  corner: 1 800000 36400000 0 0
+  corner: 2 2800000 36400000 0 0
+description: "6'|suffix: A'|LINK: CMR'|pin_name: 6'|page_number: 2'|command: BLK_PTR" 3600000 35900000 14 0 1000000 100000 -1 -1 11 1
+
+polyline: 2 0 15 300007 -1 -1 -1 0 0
+  corner: 1 800000 31600000 0 0
+  corner: 2 2800000 31600000 0 0
+description: "9'|suffix: A'|LINK: CMR'|pin_name: 9'|page_number: 2'|command: BLK_PTR" 3600000 31100000 14 0 1000000 100000 -1 -1 11 1
+
+polyline: 2 0 15 300007 -1 -1 -1 0 0
+  corner: 1 800000 30000000 0 0
+  corner: 2 2800000 30000000 0 0
+description: "10'|suffix: A'|LINK: CMR'|pin_name: 10'|page_number: 2'|command: BLK_PTR" 3600000 29500000 14 0 1000000 100000 -1 -1 11 1
+
+polyline: 2 0 15 300007 -1 -1 -1 0 0
+  corner: 1 800000 44400000 0 0
+  corner: 2 2800000 44400000 0 0
+description: "1'|suffix: A'|LINK: CMR'|pin_name: 1'|page_number: 2'|command: BLK_PTR" 3600000 43900000 14 0 1000000 100000 -1 -1 11 1
+
+add_new_page: "Дочерняя плата"
+bmp_src: "D:\works\projects\niconson electronics\Bermart-BT\version-03\related_files\pictures\00002.PIC"
+bmp_src: "D:\works\projects\niconson electronics\Bermart-BT\version-03\related_files\pictures\00001.PIC"
+bmp_src: "D:\works\projects\niconson electronics\Bermart-BT\version-03\related_files\pictures\00005.PIC"
+add_new_page: "Приложение"
+bmp_src: "D:\works\projects\niconson electronics\Bermart-BT\version-03\related_files\pictures\00002.PIC"
+bmp_src: "D:\works\projects\niconson electronics\Bermart-BT\version-03\related_files\pictures\00003.PIC"
 [end]
