@@ -4543,8 +4543,8 @@ void CFreePcbView::OnContextMenu(CWnd* pWnd, CPoint point )
 					}
 				}
 			}
-			if( m_Doc->Pages.IsThePageIncludedInNetlist( m_Doc->Pages.GetActiveNumber() ) == 0 )
-				pPopup->EnableMenuItem( ID_TEXT_GRAB_PART, MF_GRAYED );
+			//if( m_Doc->Pages.IsThePageIncludedInNetlist( m_Doc->Pages.GetActiveNumber() ) == 0 )
+			//	pPopup->EnableMenuItem( ID_TEXT_GRAB_PART, MF_GRAYED );
 		pPopup->TrackPopupMenu(TPM_LEFTALIGN | TPM_RIGHTBUTTON, point.x, point.y, pWnd );
 		break;
 
