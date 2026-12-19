@@ -9173,6 +9173,9 @@ void CFreePcbDoc::RaisePartNumbers()
 void CFreePcbDoc::PartRenumbering( CString * prefix, CString * suffix, int start, BOOL bClear, BOOL LR, BOOL bGroups)
 {
 	// reset block indexes
+	CString loc_suff = "";
+	if (suffix)
+		loc_suff = *suffix;
 	Pages.m_get_suffixes = 0;
 	//
 	int current_page = Pages.GetActiveNumber();
@@ -9206,7 +9209,7 @@ void CFreePcbDoc::PartRenumbering( CString * prefix, CString * suffix, int start
 						BOOL EN = 0;
 						if( o_num >= CLR_REF && bClear )
 							WAR_1 = TRUE;
-						else if( o_num < CLR_REF && bClear == 0 )
+						else if( o_num < CLR_REF && bClear == 0 && loc_suff.GetLength() == 0 )
 							WAR_2 = TRUE;
 						else
 							EN = 1;
