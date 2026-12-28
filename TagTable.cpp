@@ -68,13 +68,16 @@ void TagTable::CopyTagPointers(int h_index, BOOL ERASE)
 						TextData[page].RemoveAt(i);
 						PushBack(rowY, page);
 						
-						globalStartData.y += shiftY;
-						if (globalStartData.y > pgTop[globalStartData.x])
+						if (TRIGGER)
 						{
-							globalStartData.x = globalStartData.x - 1;
-							if (globalStartData.x < 0)
-								return;
-							globalStartData.y = pgBottom[globalStartData.x];
+							globalStartData.y += shiftY;
+							if (globalStartData.y > pgTop[globalStartData.x])
+							{
+								globalStartData.x = globalStartData.x - 1;
+								if (globalStartData.x < 0)
+									return;
+								globalStartData.y = pgBottom[globalStartData.x];
+							}
 						}
 						if (bCOL_STR)
 						{
@@ -84,7 +87,7 @@ void TagTable::CopyTagPointers(int h_index, BOOL ERASE)
 								if (abs(rowY - t2->m_y) < shiftY / 2)
 								{
 									BOOL bCOL = (t2->m_str.Find(".col") == 0 && t2->m_str.GetLength() == 5);
-									if (bCOL_STR)
+									if (bCOL)
 									{
 										TextData[page].RemoveAt(i2);
 									}

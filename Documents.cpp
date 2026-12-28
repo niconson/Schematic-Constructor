@@ -6695,7 +6695,7 @@ int CFreePcbDoc::DRC()
 							BOOL bDiff = 0;
 							CText * foot1 = po->GetAt(t->m_polyline_start).pAttr[index_foot_attr];
 							CText * net1 = po->GetAt(t->m_polyline_start).pAttr[index_net_attr];
-							CText * net2 = po->GetAt(t2->m_polyline_start).pAttr[index_net_attr];
+							CText * net2 = po2->GetAt(t2->m_polyline_start).pAttr[index_net_attr];
 							if( net1 && net2 == NULL )
 								bDiff = 1;
 							else if( net2 && net1 == NULL )
